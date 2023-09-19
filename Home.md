@@ -18,7 +18,3 @@ En HomeMiddle, nos destacamos por nuestra pasión por el diseño de interiores y
 
 
 ***
-## Páginas principales
-* [Entregable 1](https://github.com/CDavilad/HomeMiddle-Project/wiki/Entregable-1)
-* Guía estilo de programación
-* Reglas de programación
