@@ -1,5 +1,4 @@
 # 1. Logo
-
 ![bef8ef10ac7d47938ab846f868957532](https://github.com/CDavilad/HomeMiddle-Project/assets/63668850/6bee6ceb-c1aa-4cbf-929d-97a3e19d41dc)
 
 ***
