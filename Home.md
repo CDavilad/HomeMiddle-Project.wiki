@@ -3,7 +3,7 @@ Bienvenido a la wiki de HomeMiddle
 ***
 ## Descripción
 ***
-¡Bienvenido a nuestra aplicación de e-commerce de muebles, donde la comodidad se encuentra con la innovación! Descubre una experiencia de compra única, donde no solo puedes explorar una amplia gama de muebles elegantes y funcionales, sino que también puedes visualizar cómo se verán en tu hogar gracias a nuestra avanzada tecnología de realidad aumentada. Transforma tus espacios con confianza y estilo en un solo clic. ¡Haz de tu hogar un lugar que refleje tu personalidad y disfruta de la comodidad de comprar muebles de alta calidad desde la comodidad de tu casa!
+¡Bienvenido a nuestra aplicación de e-commerce de muebles, donde la comodidad se encuentra con la innovación! Descubre una experiencia de compra única, donde puedes explorar una amplia gama de muebles elegantes y funcionales. Transforma tus espacios con confianza y estilo en un solo clic. ¡Haz de tu hogar un lugar que refleje tu personalidad y disfruta de la comodidad de comprar muebles de alta calidad desde la comodidad de tu casa!
 
 ***
 ## Lo que nos caracteriza
