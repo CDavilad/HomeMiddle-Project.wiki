@@ -10,6 +10,7 @@
 * Las vistas deben ser funciones o clases de vista basadas en Django, siguiendo el principio de "una vista, una responsabilidad".
 * Utiliza decoradores para gestionar la autenticación, permisos y otras lógicas relacionadas con la vista.
 * Usa nombres de funciones y clases de vista descriptivos, por ejemplo, def detalle_producto(request, producto_id) en lugar de def view(request, pk).
+* No importar elementos que no se están utilizando
 
 ***
 ## Reglas para Rutas
