@@ -24,6 +24,7 @@ Beneficio de la Propuesta: Nuestra propuesta beneficiará a los consumidores al 
 ***
 
 # 4.Diagrama de arquitectura
+![image](https://github.com/CDavilad/HomeMiddle-Project/assets/63668850/86dbf715-7c9f-409a-9a5f-4412cad889b3)
 
 ***
 # 5. Ejecución
